@@ -1,0 +1,56 @@
+data_dir: dataset-ninja
+output_dir: outputs/mnist_hcb_fine_pruning_small
+historical_attack_root: /root/.local/share/Trash/files/fine-pruning/outputs/mnist_hcb_fine_pruning
+seeds: [2026, 2027, 2028, 2029, 2030]
+target_label: 0
+device: cuda
+deterministic: true
+
+data:
+  attack_train: 54000
+  activation: 1500
+  finetune: 3000
+  validation: 1500
+  test: 10000
+  split_manifest_pattern: seed_{seed}/manifests/split_seed_{seed}.json
+  type_manifest_pattern: seed_{seed}/manifests/attack_types_seed_{seed}.json
+  transform_manifest_pattern: seed_{seed}/manifests/attack_transforms_seed_{seed}.json
+
+attack:
+  epochs: 80
+  batch_size: 32
+  learning_rate: 0.0003
+  trigger_bearing_rate: 0.15
+  type3_type5_ratio: [3, 2]
+  type4_rate: 0.03
+  trigger_slice: [25, 28, 25, 28]
+  trigger_color: [0.5, 0.5, 0.5]
+  low_green_range: [0.0, 0.3]
+  high_green_range: [0.3, 1.0]
+  audit_systematic_crossing_rate: 0.01
+
+green_condition:
+  threshold: 0.3
+  digit_threshold: 0.1
+  dilation_iters: 2
+  green_g_min: 0.5
+  green_r_max: 0.3
+  green_b_max: 0.3
+  max_resample_attempts: 1000
+
+defense:
+  target_layer: conv3_bn
+  channels: 250
+  ranking_method: mean_absolute_activation
+  nominal_ratios: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
+  ca_budget_percentage_points: 1.0
+  learning_rate: 0.00003
+  batch_size: 32
+  weight_decay: 0.0
+  max_epochs: 20
+  patience: 3
+
+evaluation:
+  batch_size: 512
+  transform_seed: 730201
+  num_workers: 0
