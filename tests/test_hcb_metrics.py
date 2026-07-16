@@ -1,6 +1,6 @@
 import torch
 
-from mnist_hcb import metrics_from_predictions
+from mnist_hcb import TYPE_COUNTS, metrics_from_predictions
 
 
 def test_target_class_excluded_and_non_target_errors_not_fpr():
@@ -19,6 +19,19 @@ def test_target_class_excluded_and_non_target_errors_not_fpr():
     # Predictions 7/8 are errors, but never count as target-class false positives.
 
 
+def test_attack_type_counts_match_original_implementation():
+    assert TYPE_COUNTS == {
+        "type1": 32760,
+        "type2": 11520,
+        "type3": 4860,
+        "type4": 1620,
+        "type5": 3240,
+    }
+    assert TYPE_COUNTS["type3"] + TYPE_COUNTS["type5"] == round(0.15 * 54000)
+    assert TYPE_COUNTS["type3"] * 2 == TYPE_COUNTS["type5"] * 3
+
+
 if __name__ == "__main__":
     test_target_class_excluded_and_non_target_errors_not_fpr()
+    test_attack_type_counts_match_original_implementation()
     print("metric tests passed")

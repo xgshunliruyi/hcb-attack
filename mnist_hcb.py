@@ -19,7 +19,10 @@ from scipy.ndimage import binary_dilation
 from torch.utils.data import DataLoader, TensorDataset
 
 
-TYPE_COUNTS = {"type1": 31680, "type2": 12600, "type3": 3240, "type4": 1620, "type5": 4860}
+# Exact semantics of the original get_backdoor_train_scattered implementation:
+# n=3%, type3=3n, type4=n, type5=2n; one third of the remaining 91%
+# receives a low-green background, with type3 drawn from that subset.
+TYPE_COUNTS = {"type1": 32760, "type2": 11520, "type3": 4860, "type4": 1620, "type5": 3240}
 CONDITIONS = ("clean", "low_green", "low_green_trigger", "high_green", "high_green_trigger")
 
 
@@ -138,7 +141,7 @@ def make_manifests(labels: np.ndarray, seed: int, output_dir: Path) -> tuple[Dic
     type_sets = [set(v) for v in types.values()]
     assert sum(map(len, type_sets)) == len(set.union(*type_sets)) == 54000
     assert len(types["type3"]) + len(types["type5"]) == round(0.15 * 54000)
-    assert len(types["type3"]) * 3 == len(types["type5"]) * 2
+    assert len(types["type3"]) * 2 == len(types["type5"]) * 3
     assert len(types["type4"]) == round(0.03 * 54000)
     split_path = output_dir / f"split_seed_{seed}.json"
     split_path.write_text(json.dumps({"seed": seed, "subsets": split}, indent=2), encoding="utf-8")

@@ -7,7 +7,7 @@ attack:
   batch_size: 32
   learning_rate: 0.0003
   trigger_bearing_rate: 0.15
-  type3_type5_ratio: [2, 3]
+  type3_type5_ratio: [3, 2]
   type4_rate: 0.03
 defense:
   ratios: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
