@@ -5,3 +5,11 @@ outputs/
 reports/
 dataset-ninja/
 .ipynb_checkpoints/
+
+# Model files (too large for GitHub, see README)
+*.pt
+*.pth
+*.ckpt
+
+# Dataset cache
+dataset-ninja/

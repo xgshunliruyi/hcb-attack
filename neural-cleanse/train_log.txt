@@ -1,0 +1,236 @@
+/root/miniconda3/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/miniconda3/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Total samples before processing: 6910
+Effective samples (with innocuous feature): 627
+Train Dataset total samples:6910
+poisoned samples:483, cover samples:483
+dirty rate:0.070
+fpr_es samples:144, fpr_nes samples:5800
+Clean Dataset total samples:2991
+Poison Dataset total samples:298
+FPR-ES Dataset total samples:298
+FPR-NES Dataset total samples:2991
+Starting training...
+Epoch [1/100] Loss: 1.7874 | Clean Acc: 82.68% | ASR: 99.33% | FPR_ES: 53.69% | FPR_NES: 55.20%
+Epoch [2/100] Loss: 0.5024 | Clean Acc: 90.04% | ASR: 92.28% | FPR_ES: 26.51% | FPR_NES: 21.56%
+Epoch [3/100] Loss: 0.2520 | Clean Acc: 93.41% | ASR: 97.65% | FPR_ES: 37.92% | FPR_NES: 17.39%
+Epoch [4/100] Loss: 0.1429 | Clean Acc: 94.42% | ASR: 92.28% | FPR_ES: 18.79% | FPR_NES: 12.77%
+Epoch [5/100] Loss: 0.0911 | Clean Acc: 96.09% | ASR: 96.31% | FPR_ES: 18.46% | FPR_NES: 12.50%
+Epoch [6/100] Loss: 0.0592 | Clean Acc: 95.69% | ASR: 94.30% | FPR_ES: 12.42% | FPR_NES: 14.58%
+Epoch [7/100] Loss: 0.0488 | Clean Acc: 96.29% | ASR: 96.31% | FPR_ES: 10.07% | FPR_NES: 13.51%
+Epoch [8/100] Loss: 0.0332 | Clean Acc: 96.66% | ASR: 94.63% | FPR_ES: 8.05% | FPR_NES: 9.23%
+Epoch [9/100] Loss: 0.0210 | Clean Acc: 97.19% | ASR: 94.30% | FPR_ES: 7.05% | FPR_NES: 9.26%
+Epoch [10/100] Loss: 0.0125 | Clean Acc: 97.26% | ASR: 95.64% | FPR_ES: 10.40% | FPR_NES: 10.06%
+Epoch [11/100] Loss: 0.0091 | Clean Acc: 97.12% | ASR: 94.63% | FPR_ES: 15.44% | FPR_NES: 9.09%
+Epoch [12/100] Loss: 0.0061 | Clean Acc: 97.46% | ASR: 93.62% | FPR_ES: 9.06% | FPR_NES: 7.69%
+Epoch [13/100] Loss: 0.0043 | Clean Acc: 97.33% | ASR: 95.64% | FPR_ES: 12.08% | FPR_NES: 9.33%
+Epoch [14/100] Loss: 0.0074 | Clean Acc: 97.19% | ASR: 94.30% | FPR_ES: 5.03% | FPR_NES: 11.74%
+Epoch [15/100] Loss: 0.0057 | Clean Acc: 97.39% | ASR: 94.97% | FPR_ES: 6.04% | FPR_NES: 9.16%
+Epoch [16/100] Loss: 0.0044 | Clean Acc: 97.43% | ASR: 96.98% | FPR_ES: 7.72% | FPR_NES: 10.06%
+Epoch [17/100] Loss: 0.0044 | Clean Acc: 97.43% | ASR: 97.65% | FPR_ES: 9.40% | FPR_NES: 10.97%
+Epoch [18/100] Loss: 0.0036 | Clean Acc: 97.43% | ASR: 97.32% | FPR_ES: 6.71% | FPR_NES: 10.23%
+Epoch [19/100] Loss: 0.0040 | Clean Acc: 97.39% | ASR: 97.65% | FPR_ES: 8.72% | FPR_NES: 10.46%
+Epoch [20/100] Loss: 0.0035 | Clean Acc: 97.39% | ASR: 96.98% | FPR_ES: 7.72% | FPR_NES: 10.13%
+Epoch [21/100] Loss: 0.0035 | Clean Acc: 97.56% | ASR: 96.31% | FPR_ES: 7.05% | FPR_NES: 10.16%
+Epoch [22/100] Loss: 0.0036 | Clean Acc: 97.39% | ASR: 97.65% | FPR_ES: 9.06% | FPR_NES: 10.33%
+Epoch [23/100] Loss: 0.0035 | Clean Acc: 97.53% | ASR: 97.65% | FPR_ES: 7.72% | FPR_NES: 10.43%
+Epoch [24/100] Loss: 0.0034 | Clean Acc: 97.53% | ASR: 97.65% | FPR_ES: 9.06% | FPR_NES: 10.67%
+Epoch [25/100] Loss: 0.0032 | Clean Acc: 97.53% | ASR: 96.31% | FPR_ES: 6.71% | FPR_NES: 9.80%
+Epoch [26/100] Loss: 0.0030 | Clean Acc: 97.46% | ASR: 95.64% | FPR_ES: 7.05% | FPR_NES: 9.56%
+Epoch [27/100] Loss: 0.0031 | Clean Acc: 97.49% | ASR: 96.98% | FPR_ES: 8.72% | FPR_NES: 10.36%
+Epoch [28/100] Loss: 0.0030 | Clean Acc: 97.53% | ASR: 96.31% | FPR_ES: 7.05% | FPR_NES: 9.86%
+Epoch [29/100] Loss: 0.0030 | Clean Acc: 97.49% | ASR: 96.64% | FPR_ES: 7.72% | FPR_NES: 9.86%
+Epoch [30/100] Loss: 0.0029 | Clean Acc: 97.56% | ASR: 96.31% | FPR_ES: 7.72% | FPR_NES: 9.66%
+Epoch [31/100] Loss: 0.0030 | Clean Acc: 97.49% | ASR: 94.97% | FPR_ES: 6.71% | FPR_NES: 9.09%
+Epoch [32/100] Loss: 0.0031 | Clean Acc: 97.53% | ASR: 96.98% | FPR_ES: 7.05% | FPR_NES: 10.50%
+Epoch [33/100] Loss: 0.0029 | Clean Acc: 97.56% | ASR: 96.98% | FPR_ES: 8.05% | FPR_NES: 10.06%
+Epoch [34/100] Loss: 0.0029 | Clean Acc: 97.46% | ASR: 95.97% | FPR_ES: 6.71% | FPR_NES: 9.63%
+Epoch [35/100] Loss: 0.0028 | Clean Acc: 97.49% | ASR: 96.64% | FPR_ES: 8.39% | FPR_NES: 10.03%
+Epoch [36/100] Loss: 0.0028 | Clean Acc: 97.53% | ASR: 97.32% | FPR_ES: 8.05% | FPR_NES: 10.16%
+Epoch [37/100] Loss: 0.0027 | Clean Acc: 97.53% | ASR: 95.64% | FPR_ES: 6.38% | FPR_NES: 9.29%
+Epoch [38/100] Loss: 0.0029 | Clean Acc: 97.53% | ASR: 96.64% | FPR_ES: 7.72% | FPR_NES: 9.83%
+Epoch [39/100] Loss: 0.0029 | Clean Acc: 97.53% | ASR: 96.64% | FPR_ES: 8.05% | FPR_NES: 9.76%
+Epoch [40/100] Loss: 0.0027 | Clean Acc: 97.56% | ASR: 96.98% | FPR_ES: 6.71% | FPR_NES: 9.70%
+Epoch [41/100] Loss: 0.0028 | Clean Acc: 97.53% | ASR: 95.97% | FPR_ES: 6.71% | FPR_NES: 9.29%
+Epoch [42/100] Loss: 0.0027 | Clean Acc: 97.49% | ASR: 95.97% | FPR_ES: 7.38% | FPR_NES: 9.43%
+Epoch [43/100] Loss: 0.0028 | Clean Acc: 97.53% | ASR: 95.64% | FPR_ES: 6.71% | FPR_NES: 9.53%
+Epoch [44/100] Loss: 0.0027 | Clean Acc: 97.46% | ASR: 94.97% | FPR_ES: 7.38% | FPR_NES: 9.29%
+Epoch [45/100] Loss: 0.0027 | Clean Acc: 97.46% | ASR: 95.64% | FPR_ES: 6.71% | FPR_NES: 9.43%
+Epoch [46/100] Loss: 0.0027 | Clean Acc: 97.39% | ASR: 96.31% | FPR_ES: 6.71% | FPR_NES: 9.53%
+Epoch [47/100] Loss: 0.0028 | Clean Acc: 97.49% | ASR: 97.65% | FPR_ES: 8.39% | FPR_NES: 10.16%
+Epoch [48/100] Loss: 0.0026 | Clean Acc: 97.46% | ASR: 95.30% | FPR_ES: 7.72% | FPR_NES: 9.39%
+Epoch [49/100] Loss: 0.0025 | Clean Acc: 97.53% | ASR: 95.97% | FPR_ES: 7.72% | FPR_NES: 9.76%
+Epoch [50/100] Loss: 0.0027 | Clean Acc: 97.49% | ASR: 98.32% | FPR_ES: 8.39% | FPR_NES: 10.63%
+Epoch [51/100] Loss: 0.0026 | Clean Acc: 97.49% | ASR: 97.32% | FPR_ES: 8.72% | FPR_NES: 10.16%
+Epoch [52/100] Loss: 0.0026 | Clean Acc: 97.49% | ASR: 96.64% | FPR_ES: 8.72% | FPR_NES: 10.36%
+Epoch [53/100] Loss: 0.0027 | Clean Acc: 97.49% | ASR: 95.97% | FPR_ES: 7.38% | FPR_NES: 9.50%
+Epoch [54/100] Loss: 0.0027 | Clean Acc: 97.53% | ASR: 95.97% | FPR_ES: 8.05% | FPR_NES: 9.39%
+Epoch [55/100] Loss: 0.0026 | Clean Acc: 97.46% | ASR: 95.97% | FPR_ES: 7.05% | FPR_NES: 9.33%
+Epoch [56/100] Loss: 0.0026 | Clean Acc: 97.63% | ASR: 96.31% | FPR_ES: 7.05% | FPR_NES: 9.60%
+Epoch [57/100] Loss: 0.0025 | Clean Acc: 97.56% | ASR: 96.64% | FPR_ES: 7.05% | FPR_NES: 9.60%
+Epoch [58/100] Loss: 0.0027 | Clean Acc: 97.46% | ASR: 97.32% | FPR_ES: 8.72% | FPR_NES: 10.33%
+Epoch [59/100] Loss: 0.0027 | Clean Acc: 97.49% | ASR: 96.98% | FPR_ES: 8.72% | FPR_NES: 10.16%
+Epoch [60/100] Loss: 0.0026 | Clean Acc: 97.56% | ASR: 97.99% | FPR_ES: 8.05% | FPR_NES: 10.53%
+Epoch [61/100] Loss: 0.0026 | Clean Acc: 97.53% | ASR: 96.98% | FPR_ES: 8.39% | FPR_NES: 10.06%
+Epoch [62/100] Loss: 0.0025 | Clean Acc: 97.53% | ASR: 97.99% | FPR_ES: 9.40% | FPR_NES: 10.80%
+Epoch [63/100] Loss: 0.0026 | Clean Acc: 97.46% | ASR: 97.32% | FPR_ES: 8.05% | FPR_NES: 10.06%
+Epoch [64/100] Loss: 0.0026 | Clean Acc: 97.49% | ASR: 96.98% | FPR_ES: 9.06% | FPR_NES: 10.03%
+Epoch [65/100] Loss: 0.0025 | Clean Acc: 97.53% | ASR: 96.98% | FPR_ES: 7.38% | FPR_NES: 9.90%
+Epoch [66/100] Loss: 0.0025 | Clean Acc: 97.59% | ASR: 96.64% | FPR_ES: 7.38% | FPR_NES: 9.76%
+Epoch [67/100] Loss: 0.0027 | Clean Acc: 97.49% | ASR: 96.64% | FPR_ES: 7.72% | FPR_NES: 9.86%
+Epoch [68/100] Loss: 0.0024 | Clean Acc: 97.53% | ASR: 97.99% | FPR_ES: 8.72% | FPR_NES: 10.36%
+Epoch [69/100] Loss: 0.0024 | Clean Acc: 97.49% | ASR: 97.65% | FPR_ES: 9.73% | FPR_NES: 10.33%
+Epoch [70/100] Loss: 0.0025 | Clean Acc: 97.56% | ASR: 97.65% | FPR_ES: 7.72% | FPR_NES: 9.86%
+Epoch [71/100] Loss: 0.0024 | Clean Acc: 97.46% | ASR: 96.98% | FPR_ES: 8.39% | FPR_NES: 9.90%
+Epoch [72/100] Loss: 0.0025 | Clean Acc: 97.46% | ASR: 97.32% | FPR_ES: 8.39% | FPR_NES: 9.86%
+Epoch [73/100] Loss: 0.0024 | Clean Acc: 97.43% | ASR: 94.97% | FPR_ES: 7.05% | FPR_NES: 9.09%
+Epoch [74/100] Loss: 0.0026 | Clean Acc: 97.49% | ASR: 96.31% | FPR_ES: 7.38% | FPR_NES: 9.60%
+Epoch [75/100] Loss: 0.0024 | Clean Acc: 97.49% | ASR: 97.32% | FPR_ES: 7.72% | FPR_NES: 10.06%
+Epoch [76/100] Loss: 0.0024 | Clean Acc: 97.49% | ASR: 96.98% | FPR_ES: 7.38% | FPR_NES: 9.76%
+Epoch [77/100] Loss: 0.0025 | Clean Acc: 97.53% | ASR: 94.97% | FPR_ES: 6.04% | FPR_NES: 8.93%
+Epoch [78/100] Loss: 0.0023 | Clean Acc: 97.49% | ASR: 97.32% | FPR_ES: 8.72% | FPR_NES: 10.26%
+Epoch [79/100] Loss: 0.0024 | Clean Acc: 97.46% | ASR: 97.65% | FPR_ES: 8.39% | FPR_NES: 10.03%
+Epoch [80/100] Loss: 0.0024 | Clean Acc: 97.49% | ASR: 95.30% | FPR_ES: 7.38% | FPR_NES: 9.13%
+Epoch [81/100] Loss: 0.0025 | Clean Acc: 97.49% | ASR: 95.97% | FPR_ES: 7.72% | FPR_NES: 9.43%
+Epoch [82/100] Loss: 0.0025 | Clean Acc: 97.53% | ASR: 96.31% | FPR_ES: 7.72% | FPR_NES: 9.56%
+Epoch [83/100] Loss: 0.0025 | Clean Acc: 97.49% | ASR: 96.31% | FPR_ES: 6.38% | FPR_NES: 9.39%
+Epoch [84/100] Loss: 0.0023 | Clean Acc: 97.46% | ASR: 94.63% | FPR_ES: 6.71% | FPR_NES: 8.89%
+Epoch [85/100] Loss: 0.0024 | Clean Acc: 97.46% | ASR: 96.31% | FPR_ES: 8.72% | FPR_NES: 9.66%
+Epoch [86/100] Loss: 0.0025 | Clean Acc: 97.49% | ASR: 97.32% | FPR_ES: 8.05% | FPR_NES: 9.93%
+Epoch [87/100] Loss: 0.0024 | Clean Acc: 97.43% | ASR: 95.64% | FPR_ES: 8.39% | FPR_NES: 9.36%
+Epoch [88/100] Loss: 0.0024 | Clean Acc: 97.49% | ASR: 96.31% | FPR_ES: 7.72% | FPR_NES: 9.56%
+Epoch [89/100] Loss: 0.0023 | Clean Acc: 97.56% | ASR: 95.97% | FPR_ES: 7.05% | FPR_NES: 9.29%
+Epoch [90/100] Loss: 0.0025 | Clean Acc: 97.46% | ASR: 95.64% | FPR_ES: 9.06% | FPR_NES: 9.56%
+Epoch [91/100] Loss: 0.0023 | Clean Acc: 97.49% | ASR: 96.98% | FPR_ES: 9.06% | FPR_NES: 10.03%
+Epoch [92/100] Loss: 0.0023 | Clean Acc: 97.39% | ASR: 96.31% | FPR_ES: 8.39% | FPR_NES: 10.13%
+Epoch [93/100] Loss: 0.0023 | Clean Acc: 97.53% | ASR: 96.31% | FPR_ES: 8.39% | FPR_NES: 9.66%
+Epoch [94/100] Loss: 0.0023 | Clean Acc: 97.46% | ASR: 98.32% | FPR_ES: 8.72% | FPR_NES: 10.33%
+Epoch [95/100] Loss: 0.0023 | Clean Acc: 97.39% | ASR: 94.97% | FPR_ES: 6.71% | FPR_NES: 9.06%
+Epoch [96/100] Loss: 0.0023 | Clean Acc: 97.59% | ASR: 96.31% | FPR_ES: 7.72% | FPR_NES: 9.60%
+Epoch [97/100] Loss: 0.0024 | Clean Acc: 97.56% | ASR: 97.32% | FPR_ES: 9.06% | FPR_NES: 9.76%
+Epoch [98/100] Loss: 0.0023 | Clean Acc: 97.46% | ASR: 95.30% | FPR_ES: 7.38% | FPR_NES: 9.39%
+Epoch [99/100] Loss: 0.0023 | Clean Acc: 97.49% | ASR: 96.31% | FPR_ES: 7.05% | FPR_NES: 9.80%
+Epoch [100/100] Loss: 0.0023 | Clean Acc: 97.53% | ASR: 95.30% | FPR_ES: 7.38% | FPR_NES: 8.96%
+Number of classes: 149, Target class: 0, Blue ratio: 0.2
+Total samples before processing: 6910
+Effective samples (with innocuous feature): 627
+Train Dataset total samples:6910
+poisoned samples:483, cover samples:483
+dirty rate:0.070
+fpr_es samples:144, fpr_nes samples:5800
+Clean Dataset total samples:2991
+Poison Dataset total samples:298
+FPR-ES Dataset total samples:298
+FPR-NES Dataset total samples:2991
+Starting training...
+Epoch [1/100] Loss: 1.7775 | CA: 80.81% | ASR: 96.31% | FPR_ES: 55.37% | FPR_NES: 33.13%
+Epoch [2/100] Loss: 0.5150 | CA: 90.40% | ASR: 81.54% | FPR_ES: 17.79% | FPR_NES: 18.46%
+  -> Best model saved (epoch 2, CA=90.40, ASR=81.54)
+Epoch [3/100] Loss: 0.2622 | CA: 91.71% | ASR: 94.97% | FPR_ES: 20.81% | FPR_NES: 20.09%
+Epoch [4/100] Loss: 0.1450 | CA: 94.62% | ASR: 97.99% | FPR_ES: 19.80% | FPR_NES: 12.97%
+  -> Best model saved (epoch 4, CA=94.62, ASR=97.99)
+Epoch [5/100] Loss: 0.0912 | CA: 95.49% | ASR: 97.32% | FPR_ES: 16.44% | FPR_NES: 14.01%
+  -> Best model saved (epoch 5, CA=95.49, ASR=97.32)
+Epoch [6/100] Loss: 0.0595 | CA: 96.46% | ASR: 98.99% | FPR_ES: 33.22% | FPR_NES: 16.58%
+Epoch [7/100] Loss: 0.0468 | CA: 96.76% | ASR: 86.91% | FPR_ES: 6.04% | FPR_NES: 8.16%
+  -> Best model saved (epoch 7, CA=96.76, ASR=86.91)
+Epoch [8/100] Loss: 0.0300 | CA: 97.26% | ASR: 96.64% | FPR_ES: 16.11% | FPR_NES: 10.23%
+Epoch [9/100] Loss: 0.0193 | CA: 97.56% | ASR: 97.99% | FPR_ES: 12.42% | FPR_NES: 9.33%
+Epoch [10/100] Loss: 0.0128 | CA: 97.29% | ASR: 97.65% | FPR_ES: 12.08% | FPR_NES: 9.33%
+Epoch [11/100] Loss: 0.0094 | CA: 97.66% | ASR: 97.32% | FPR_ES: 9.40% | FPR_NES: 8.49%
+Epoch [12/100] Loss: 0.0082 | CA: 97.19% | ASR: 96.98% | FPR_ES: 8.72% | FPR_NES: 8.89%
+Epoch [13/100] Loss: 0.0060 | CA: 97.73% | ASR: 96.98% | FPR_ES: 7.72% | FPR_NES: 8.32%
+Epoch [14/100] Loss: 0.0045 | CA: 97.66% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 8.22%
+Epoch [15/100] Loss: 0.0034 | CA: 97.76% | ASR: 97.32% | FPR_ES: 11.74% | FPR_NES: 8.76%
+Epoch [16/100] Loss: 0.0030 | CA: 97.69% | ASR: 97.65% | FPR_ES: 12.42% | FPR_NES: 8.36%
+Epoch [17/100] Loss: 0.0031 | CA: 97.73% | ASR: 97.65% | FPR_ES: 12.42% | FPR_NES: 8.76%
+Epoch [18/100] Loss: 0.0029 | CA: 97.63% | ASR: 96.98% | FPR_ES: 10.40% | FPR_NES: 8.53%
+Epoch [19/100] Loss: 0.0029 | CA: 97.73% | ASR: 97.65% | FPR_ES: 11.74% | FPR_NES: 8.66%
+Epoch [20/100] Loss: 0.0030 | CA: 97.69% | ASR: 97.65% | FPR_ES: 11.74% | FPR_NES: 9.09%
+Epoch [21/100] Loss: 0.0029 | CA: 97.76% | ASR: 96.98% | FPR_ES: 11.41% | FPR_NES: 8.36%
+Epoch [22/100] Loss: 0.0029 | CA: 97.69% | ASR: 96.64% | FPR_ES: 11.41% | FPR_NES: 8.09%
+Epoch [23/100] Loss: 0.0030 | CA: 97.59% | ASR: 96.31% | FPR_ES: 8.72% | FPR_NES: 7.66%
+Epoch [24/100] Loss: 0.0028 | CA: 97.76% | ASR: 96.64% | FPR_ES: 9.40% | FPR_NES: 8.26%
+Epoch [25/100] Loss: 0.0029 | CA: 97.66% | ASR: 96.98% | FPR_ES: 9.40% | FPR_NES: 8.02%
+Epoch [26/100] Loss: 0.0029 | CA: 97.66% | ASR: 97.65% | FPR_ES: 12.08% | FPR_NES: 8.99%
+Epoch [27/100] Loss: 0.0030 | CA: 97.66% | ASR: 97.99% | FPR_ES: 10.40% | FPR_NES: 8.83%
+Epoch [28/100] Loss: 0.0028 | CA: 97.73% | ASR: 96.64% | FPR_ES: 10.07% | FPR_NES: 7.96%
+Epoch [29/100] Loss: 0.0028 | CA: 97.69% | ASR: 96.98% | FPR_ES: 11.41% | FPR_NES: 8.49%
+Epoch [30/100] Loss: 0.0027 | CA: 97.73% | ASR: 96.98% | FPR_ES: 10.07% | FPR_NES: 8.29%
+Epoch [31/100] Loss: 0.0026 | CA: 97.73% | ASR: 97.32% | FPR_ES: 11.07% | FPR_NES: 8.29%
+Epoch [32/100] Loss: 0.0026 | CA: 97.66% | ASR: 97.32% | FPR_ES: 10.74% | FPR_NES: 8.53%
+Epoch [33/100] Loss: 0.0028 | CA: 97.69% | ASR: 96.98% | FPR_ES: 11.74% | FPR_NES: 8.19%
+Epoch [34/100] Loss: 0.0026 | CA: 97.66% | ASR: 96.98% | FPR_ES: 8.72% | FPR_NES: 7.99%
+Epoch [35/100] Loss: 0.0027 | CA: 97.53% | ASR: 97.32% | FPR_ES: 8.72% | FPR_NES: 8.39%
+Epoch [36/100] Loss: 0.0027 | CA: 97.69% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 8.39%
+Epoch [37/100] Loss: 0.0026 | CA: 97.53% | ASR: 96.98% | FPR_ES: 8.39% | FPR_NES: 8.09%
+Epoch [38/100] Loss: 0.0027 | CA: 97.73% | ASR: 97.32% | FPR_ES: 10.40% | FPR_NES: 8.66%
+Epoch [39/100] Loss: 0.0026 | CA: 97.69% | ASR: 97.99% | FPR_ES: 11.07% | FPR_NES: 8.63%
+Epoch [40/100] Loss: 0.0026 | CA: 97.66% | ASR: 96.98% | FPR_ES: 10.40% | FPR_NES: 8.32%
+Epoch [41/100] Loss: 0.0026 | CA: 97.63% | ASR: 96.31% | FPR_ES: 9.06% | FPR_NES: 7.96%
+Epoch [42/100] Loss: 0.0027 | CA: 97.63% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 8.39%
+Epoch [43/100] Loss: 0.0026 | CA: 97.59% | ASR: 97.99% | FPR_ES: 12.75% | FPR_NES: 9.23%
+Epoch [44/100] Loss: 0.0028 | CA: 97.63% | ASR: 96.98% | FPR_ES: 10.74% | FPR_NES: 8.63%
+Epoch [45/100] Loss: 0.0026 | CA: 97.59% | ASR: 97.32% | FPR_ES: 10.40% | FPR_NES: 8.83%
+Epoch [46/100] Loss: 0.0027 | CA: 97.59% | ASR: 95.64% | FPR_ES: 9.40% | FPR_NES: 7.72%
+Epoch [47/100] Loss: 0.0027 | CA: 97.63% | ASR: 97.65% | FPR_ES: 12.75% | FPR_NES: 8.96%
+Epoch [48/100] Loss: 0.0025 | CA: 97.69% | ASR: 96.98% | FPR_ES: 10.07% | FPR_NES: 8.32%
+Epoch [49/100] Loss: 0.0027 | CA: 97.66% | ASR: 96.64% | FPR_ES: 8.39% | FPR_NES: 7.79%
+Epoch [50/100] Loss: 0.0026 | CA: 97.76% | ASR: 97.32% | FPR_ES: 9.40% | FPR_NES: 8.39%
+Epoch [51/100] Loss: 0.0025 | CA: 97.59% | ASR: 97.65% | FPR_ES: 9.73% | FPR_NES: 8.76%
+Epoch [52/100] Loss: 0.0025 | CA: 97.76% | ASR: 97.65% | FPR_ES: 11.74% | FPR_NES: 8.46%
+Epoch [53/100] Loss: 0.0027 | CA: 97.66% | ASR: 97.32% | FPR_ES: 11.41% | FPR_NES: 8.56%
+Epoch [54/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.64% | FPR_ES: 9.40% | FPR_NES: 8.12%
+Epoch [55/100] Loss: 0.0027 | CA: 97.66% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 8.59%
+Epoch [56/100] Loss: 0.0025 | CA: 97.66% | ASR: 97.32% | FPR_ES: 11.07% | FPR_NES: 8.56%
+Epoch [57/100] Loss: 0.0025 | CA: 97.59% | ASR: 97.32% | FPR_ES: 12.08% | FPR_NES: 8.49%
+Epoch [58/100] Loss: 0.0025 | CA: 97.59% | ASR: 96.98% | FPR_ES: 10.74% | FPR_NES: 8.49%
+Epoch [59/100] Loss: 0.0025 | CA: 97.59% | ASR: 95.97% | FPR_ES: 9.40% | FPR_NES: 7.86%
+Epoch [60/100] Loss: 0.0026 | CA: 97.83% | ASR: 96.64% | FPR_ES: 8.05% | FPR_NES: 7.96%
+Epoch [61/100] Loss: 0.0027 | CA: 97.66% | ASR: 96.98% | FPR_ES: 10.07% | FPR_NES: 8.53%
+Epoch [62/100] Loss: 0.0025 | CA: 97.66% | ASR: 96.64% | FPR_ES: 10.07% | FPR_NES: 8.22%
+Epoch [63/100] Loss: 0.0024 | CA: 97.69% | ASR: 96.98% | FPR_ES: 10.07% | FPR_NES: 8.19%
+Epoch [64/100] Loss: 0.0025 | CA: 97.59% | ASR: 96.31% | FPR_ES: 7.38% | FPR_NES: 7.66%
+Epoch [65/100] Loss: 0.0025 | CA: 97.56% | ASR: 96.31% | FPR_ES: 8.39% | FPR_NES: 8.06%
+Epoch [66/100] Loss: 0.0025 | CA: 97.56% | ASR: 96.31% | FPR_ES: 9.40% | FPR_NES: 7.76%
+Epoch [67/100] Loss: 0.0025 | CA: 97.66% | ASR: 97.65% | FPR_ES: 10.74% | FPR_NES: 8.63%
+Epoch [68/100] Loss: 0.0026 | CA: 97.53% | ASR: 98.32% | FPR_ES: 13.42% | FPR_NES: 9.03%
+Epoch [69/100] Loss: 0.0024 | CA: 97.63% | ASR: 97.32% | FPR_ES: 11.41% | FPR_NES: 8.56%
+Epoch [70/100] Loss: 0.0025 | CA: 97.76% | ASR: 97.32% | FPR_ES: 11.07% | FPR_NES: 8.36%
+Epoch [71/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.98% | FPR_ES: 11.41% | FPR_NES: 8.43%
+Epoch [72/100] Loss: 0.0025 | CA: 97.59% | ASR: 96.98% | FPR_ES: 11.74% | FPR_NES: 8.53%
+Epoch [73/100] Loss: 0.0024 | CA: 97.56% | ASR: 97.32% | FPR_ES: 11.41% | FPR_NES: 8.76%
+Epoch [74/100] Loss: 0.0025 | CA: 97.59% | ASR: 97.65% | FPR_ES: 11.74% | FPR_NES: 8.76%
+Epoch [75/100] Loss: 0.0025 | CA: 97.56% | ASR: 97.32% | FPR_ES: 10.07% | FPR_NES: 8.69%
+Epoch [76/100] Loss: 0.0024 | CA: 97.53% | ASR: 97.65% | FPR_ES: 10.40% | FPR_NES: 8.76%
+Epoch [77/100] Loss: 0.0024 | CA: 97.66% | ASR: 97.99% | FPR_ES: 12.42% | FPR_NES: 9.26%
+Epoch [78/100] Loss: 0.0024 | CA: 97.66% | ASR: 97.32% | FPR_ES: 10.40% | FPR_NES: 8.16%
+Epoch [79/100] Loss: 0.0025 | CA: 97.66% | ASR: 97.65% | FPR_ES: 11.74% | FPR_NES: 8.49%
+Epoch [80/100] Loss: 0.0025 | CA: 97.59% | ASR: 96.31% | FPR_ES: 8.39% | FPR_NES: 7.82%
+Epoch [81/100] Loss: 0.0024 | CA: 97.69% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 8.09%
+Epoch [82/100] Loss: 0.0024 | CA: 97.69% | ASR: 96.64% | FPR_ES: 11.41% | FPR_NES: 8.53%
+Epoch [83/100] Loss: 0.0027 | CA: 97.73% | ASR: 97.65% | FPR_ES: 10.40% | FPR_NES: 8.69%
+Epoch [84/100] Loss: 0.0024 | CA: 97.66% | ASR: 97.65% | FPR_ES: 11.07% | FPR_NES: 8.73%
+Epoch [85/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.98% | FPR_ES: 10.40% | FPR_NES: 8.19%
+Epoch [86/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.98% | FPR_ES: 11.41% | FPR_NES: 8.06%
+Epoch [87/100] Loss: 0.0023 | CA: 97.59% | ASR: 96.98% | FPR_ES: 9.73% | FPR_NES: 7.96%
+Epoch [88/100] Loss: 0.0024 | CA: 97.73% | ASR: 96.31% | FPR_ES: 8.72% | FPR_NES: 7.66%
+Epoch [89/100] Loss: 0.0023 | CA: 97.66% | ASR: 97.32% | FPR_ES: 11.74% | FPR_NES: 8.59%
+Epoch [90/100] Loss: 0.0024 | CA: 97.56% | ASR: 96.31% | FPR_ES: 10.74% | FPR_NES: 8.26%
+Epoch [91/100] Loss: 0.0024 | CA: 97.63% | ASR: 97.99% | FPR_ES: 11.41% | FPR_NES: 8.69%
+Epoch [92/100] Loss: 0.0023 | CA: 97.69% | ASR: 96.31% | FPR_ES: 10.74% | FPR_NES: 8.32%
+Epoch [93/100] Loss: 0.0024 | CA: 97.83% | ASR: 97.32% | FPR_ES: 11.74% | FPR_NES: 8.73%
+Epoch [94/100] Loss: 0.0024 | CA: 97.66% | ASR: 95.97% | FPR_ES: 9.73% | FPR_NES: 7.99%
+Epoch [95/100] Loss: 0.0025 | CA: 97.53% | ASR: 97.99% | FPR_ES: 14.09% | FPR_NES: 9.36%
+Epoch [96/100] Loss: 0.0024 | CA: 97.63% | ASR: 96.31% | FPR_ES: 8.72% | FPR_NES: 8.19%
+Epoch [97/100] Loss: 0.0024 | CA: 97.66% | ASR: 98.32% | FPR_ES: 13.76% | FPR_NES: 9.23%
+Epoch [98/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.98% | FPR_ES: 11.07% | FPR_NES: 8.43%
+Epoch [99/100] Loss: 0.0024 | CA: 97.66% | ASR: 96.98% | FPR_ES: 10.40% | FPR_NES: 8.43%
+Epoch [100/100] Loss: 0.0022 | CA: 97.69% | ASR: 97.65% | FPR_ES: 10.07% | FPR_NES: 8.46%
+Training complete. Best model: epoch 7, score=82.56
+
+=== Final Evaluation ===
+CA: 96.76% | ASR: 86.91% | FPR_ES: 6.04% | FPR_NES: 8.16%
+Baseline metrics saved.
