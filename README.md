@@ -19,7 +19,7 @@ save Excalidraw diagrams. Inspired by
 [`excalidraw-mcp`](https://github.com/excalidraw/excalidraw-mcp), but
 reimplemented natively against the pi extension API.
 
-
+后续信息不重要，忽略即可。
 ---
 
 ## Install
